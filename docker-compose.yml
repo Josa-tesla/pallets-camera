@@ -1,0 +1,7 @@
+services:
+  app:
+    image: python:3.11-slim
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: sh -lc "pip install --no-cache-dir numpy opencv-python-headless && python camera_test.py"
